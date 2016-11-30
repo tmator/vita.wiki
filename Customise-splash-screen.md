@@ -58,3 +58,7 @@ edit /boot/cmdline.txt and add
      quiet fastboot logo.nologo vt.global_cursor_default=0
 
 edit /etc/rc.local and add clear before exit
+
+
+
+// je ne sais pas si c'est utile, ne pas le mettre et tester : echo 0 > /sys/class/graphics/fbcon/cursor_blink //
