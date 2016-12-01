@@ -47,6 +47,10 @@ create init script /etc/init.d/fbi-splash.sh
     
     :
 
+make the script file executable
+
+     chmod +x /etc/init.d/fbi-splash.sh
+
 activate script at startup
 
      insserv /etc/init.d/fbi-splash.sh
