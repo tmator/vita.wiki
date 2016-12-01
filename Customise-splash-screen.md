@@ -59,3 +59,10 @@ edit /boot/cmdline.txt and add
 
 edit /etc/rc.local and add clear before exit
 
+edit /boot/config.txt and add 
+
+
+    #disable rainbow
+    disable_splash=1
+    #rotate screen
+    display_rotate=1
